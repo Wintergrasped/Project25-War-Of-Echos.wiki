@@ -67,7 +67,7 @@ Amidst the chaos, the Riftborn have carved out bastions of safety—camps hidden
 
 The Riftborn are more than survivors—they are rebels against an unwinnable war. The warzones are not random; they are orchestrated. The portals do not just tear through space, but through time itself, trapping civilizations in an eternal loop.
 
-The true mission? To break the cycle.
+The true mission? **To break the cycle.**
 
 To do that, you must unravel the mystery of the Core, navigate the ever-changing battlefields, and gather allies who believe in the possibility of escape. But to reach the Core, you must first survive the escalating battles, where every enemy you defeat comes back stronger, every spell you cast becomes another weapon for your foes.
 
@@ -75,15 +75,65 @@ To do that, you must unravel the mystery of the Core, navigate the ever-changing
 
 The war has bred factions, each with their own ideology, agenda, and fractured past. Some seek to end the war, while others thrive within it.
 
-The Riftborn – A scattered group of warriors, spellcasters, and rogue machines who resist the Echo Effect and seek to uncover the truth behind the Singularity Event. They protect the safe havens and fight to outmaneuver the war’s endless adaptation.
+### The Riftborn
 
-The Echo Lords – Entities that have fully embraced the war, evolving beyond mortality. They exist as living weapons, feeding off the conflict and manipulating weaker beings into endless battle. Some suspect they are the war’s true architects.
+A scattered group of warriors, spellcasters, and rogue machines who resist the Echo Effect and seek to uncover the truth behind the Singularity Event. They protect the safe havens and fight to outmaneuver the war’s endless adaptation.
 
-The Forgotten Legion – Once noble heroes, now twisted by the cycle of death and rebirth. They have lost their original cause and now fight simply because it is all they know.
+Leader: Archmage Selian Valcor
 
-The Ardent Cog – A rogue AI faction that has fused magic and technology to an extreme degree. They believe the war is a test to determine the strongest form of intelligence, and they seek to become the war’s ultimate evolution.
+Capital: The Bastion of Echoes
 
-The Hollow Veil – An enigmatic cult that worships the Core, believing it to be a divine entity that will one day choose the worthiest warriors to ascend beyond mortality.
+Belief: The war is a puzzle to be solved, and the Core is the key.
+
+Major Organization: The Silent Arcanum, a secret order of Riftborn scholars dedicated to deciphering ancient texts that may hold the key to the Core’s destruction.
+
+### The Echo Lords
+
+Entities that have fully embraced the war, evolving beyond mortality. They exist as living weapons, feeding off the conflict and manipulating weaker beings into endless battle. Some suspect they are the war’s true architects.
+
+Leader: Lord Zareth, a former Riftborn who abandoned the cause for ultimate power.
+
+Capital: The Tower of Unmaking, a shifting spire that appears in different battlefields.
+
+Belief: The war is evolution. Only the strongest deserve to exist.
+
+Major Organization: The Bloodbound Covenant, an elite sect of warriors who swear loyalty to Zareth, absorbing Echoes into their very essence to enhance their strength.
+
+### The Forgotten Legion
+
+Once noble heroes, now twisted by the cycle of death and rebirth. They have lost their original cause and now fight simply because it is all they know.
+
+Leader: None; the Legion is leaderless, bound only by their ceaseless duty.
+
+Capital: None; they wander, appearing only when war demands it.
+
+Belief: There is no end to battle, only the next war.
+
+Major Organization: The Pale Vanguard, a unit of ancient warriors who refuse to acknowledge any leader, serving only the will of the battlefield itself.
+
+### The Ardent Cog
+
+A rogue AI faction that has fused magic and technology to an extreme degree. They believe the war is a test to determine the strongest form of intelligence, and they seek to become the war’s ultimate evolution.
+
+Leader: Overmind Veritus
+
+Capital: Nexus Prime, an AI-built megacity drifting between dimensions.
+
+Belief: The Core is the final algorithm, and only the most advanced should reach it.
+
+Major Organization: The Singularity Engine, a research division dedicated to merging AI cognition with ancient magic.
+
+### The Hollow Veil
+
+An enigmatic cult that worships the Core, believing it to be a divine entity that will one day choose the worthiest warriors to ascend beyond mortality.
+
+Leader: Prophetess Elyndra
+
+Capital: The Sanctum of Echoes, a ruined temple said to house messages from the Core itself.
+
+Belief: The Core is a god, and only those who prove themselves in battle will be chosen.
+
+Major Organization: The Veilborn, fanatics who undergo rituals to bind themselves closer to the Core’s influence, becoming its living emissaries.
 
 ## The Truth Behind the Portals
 
